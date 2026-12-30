@@ -22,7 +22,7 @@ A demo can be viewed ✨[HERE](https://provisioning.kazvee.com/)✨
 * Real recipe photos showcasing delicious results
 * Mobile-responsive site for optimal viewing across all devices
 * Dynamic image carousel on the landing page for a visually engaging user experience
-* [Umami](https://umami.is/) (privacy-friendly analytics)  
+* [PostHog](https://posthog.com/)
 * [Cloudflare Web Analytics](https://www.cloudflare.com/products/web-analytics/)  
 
 ## Installation
