@@ -6,7 +6,7 @@ sidebar_position: 99
 
 This site uses [PostHog](https://posthog.com/) and [Cloudflare Web Analytics](https://www.cloudflare.com/products/web-analytics/) to understand how visitors interact with the site and improve the user experience.
 
-## Umami
+## PostHog
 Runs in cookieless mode by default. Optional tracking is enabled only with visitor consent.
 
 ## Cloudflare
