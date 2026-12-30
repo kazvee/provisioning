@@ -75,7 +75,20 @@ const config = {
   ],
 
   plugins: [
-    require.resolve('docusaurus-lunr-search')
+    require.resolve('docusaurus-lunr-search'),
+
+    [
+      'posthog-docusaurus',
+      {
+        apiKey: process.env.POSTHOG_PROJECT_TOKEN,
+        appUrl: process.env.POSTHOG_HOST,
+        enableInDevelopment: false,
+
+        // Privacy-conscious analytics
+        cookieless_mode: 'on_reject',
+        person_profiles: 'never',
+      },
+    ],
   ],
 
   themeConfig:
@@ -167,12 +180,6 @@ const config = {
       },
     }),
   scripts: [
-    {
-      src: process.env.UMAMI_SCRIPT_URL,
-      async: true,
-      defer: true,
-      'data-website-id': process.env.UMAMI_WEBSITE_ID,
-    },
     {
       src: 'https://static.cloudflareinsights.com/beacon.min.js',
       defer: true,
