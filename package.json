@@ -30,7 +30,6 @@
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
-    "baseline-browser-mapping": "^2.10.8",
     "cross-env": "^10.1.0"
   },
   "browserslist": {
